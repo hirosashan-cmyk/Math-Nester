@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MATH NESTERS – Smart Attendance and Fee Management System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="MATH NESTERS: attendance, fee management, joining dates and profit and loss for a tuition centre.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="sb"><div class="brand"><b>MATH <span>NESTERS</span></b><small>Smart Attendance and Fee Management System</small></div><nav id="nav"></nav><div style="padding:14px 10px;font-size:11px;opacity:.65">Created by Mr. Rabi</div></aside>
+<main><div class="top"><button class="burger" onclick="sb.classList.toggle('open')">☰</button><h1 id="ttl"></h1><div style="position:relative"><input id="gs" placeholder="🔍 Search student / teacher" oninput="gsr(this.value)" style="width:min(230px,42vw)"><div id="gsr"></div></div><button class="btn o s" onclick="exportXlsx()">⬇ Export Excel</button><span class="badge" style="background:var(--red)">PROTOTYPE</span></div><div id="pg"></div></main>
+<div class="mod" id="mod" onclick="if(event.target===this)closeM()"><div class="card" id="mbox"></div></div><div id="toast"></div>
+
+<!-- Libraries: QR code maker, QR code reader, Excel export -->
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<!-- App: private data first, then the application -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
